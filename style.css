@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.navbar ul li {
+    display: inline;
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    margin-left: 20px;
+    color:grey ;
+    font-size: 18px;
+}
+
+.navbar ul li a:hover {
+    text-decoration: underline green;
+    
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-color: white;
+    padding: 10px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+}
+
+.btn {
+    text-decoration: none;
+    color: white;
+    background-color: green;
+    border-radius: 19px;
+    padding: 10px;
+}
+
+.body{
+    margin: 160px;
+}
+
+.body h2 {
+    
+    font-size: 50px;
+    font-family: 'Times New Roman', Times, serif;
+    width: 500px;
+}
+
+.body p {
+    padding-top: 20px;
+    width: 300px;
+    color: grey;
+    font-size: 14px;
+    padding-bottom: 20px;
+    line-height: 1.5;
+}
+
+.hero-section {
+    display: flex;
+    justify-content: space-around;
+}
+
+.hero-section img {
+    width: 600px;
+    height: 850px;
+    padding-top: 100px;
+}
+
+main div h2 {
+    font-family: sans-serif;
+    font: 39px;
+    padding-bottom: 12px;
+}
+
+main div p {
+    font-family: sans-serif;
+    font-size: 12px;
+    width: 450px;
+    line-height: 1.8;
+    color: gray;
+}
+
+.all {
+    padding: 30px 168px;
+    
+    background-color: whitesmoke;
+    
+}
+
+article .real {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.normal p{
+    width: 500px;
+    margin-bottom: 30px;
+    padding-top: 10px;
+    color: gray;
+}
+
+.normal h2 {
+    font-family: sans-serif;
+    
+}
+
+.real div h4 {
+    font-family: sans-serif;
+    font-size: 21px;
+    line-height: 1.8;
+
+}
+
+.real div p {
+    font-family: sans-serif;
+    color: gray;
+    font-size: 14px;
+    width: 200px;
+
+}
+
+.real img {
+    width: 60px;
+    height: 60px;
+}
+
+.foot {
+    margin: 160px;
+}
+
+.foot div h3 {
+    font-size: 24px;
+    padding-bottom: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    
+}
+
+.foot img {
+    width: 250px;
+    height: 200px;
+    border-radius: 10px;
+}
+
+.tops {
+    display: flex;
+    align-items: center;
+    gap:30px;
+
+}
+
+.tops div h6 {
+    padding-top: 12px;
+    
+}
+
+.tops div h4 {
+    padding-top: 10px;
+    font-size: 19px;
+    width: 70%;
+    padding-bottom: 12px;
+}
+
+
+.tops div h4 a{
+    text-decoration: none;
+    color: black;
+}
+.tops div p {
+    font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    width: 70%;
+    color: gray;
+    line-height: 1.8;
+}
+
+.form {
+    background-color: white;
+    box-shadow: 1px 20px 12px 1px rgba(0, 0, 0, 0.2);
+}
+
+.done {
+    display: flex;
+    justify-content: space-around;
+}
+
+.done ul {
+    list-style: none;
+    line-height: 1.8;
+}
+
+.done ul li a {
+    text-decoration: none;
+}
+
+
+.close {
+    padding: 30px;
+    background-color: lightblue;
+}
+
+.social-media {
+    margin-left: 150px;
+    
+}
+
+.okay {
+
+    display: flex;
+    justify-content: space-between;
+}
+
+.copyright {
+    margin-left: 90px;
+}
+
+@media only screen and (max-width: 600px) {
+
+    .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .navbar ul {
+        display: none;
+    }
+
+    .navbar a {
+        display: none;
+    }
+    .hero-section {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .hero-section img {
+        width: 100%;
+        height: 100%;
+        padding-top: 20px;
+    }
+
+    .body {
+        margin: 40px;
+        text-align: center;
+    }
+
+    .body h2 {
+        width: 100%;
+        font-size: 30px;
+    }
+
+    .body p {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .all {
+        padding: 20px;
+    }
+
+    article .real {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .normal p {
+        width: 100%;
+    }
+
+    .real div p {
+        width: 100%;
+    }
+
+    .foot {
+        margin: 20px;
+        text-align: center;
+    }
+
+    .tops {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tops div h4, .tops div p {
+        width: 100%;
+    }
+
+    .done {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .done ul {
+        text-align: center;
+        margin-bottom: 20px;
+    }
+
+    .social-media {
+        margin-left: 0;
+       flex-direction: column;
+        margin-bottom: 20px;
+    }
+
+    .copyright {
+        margin: 20px;
+    }
+}
