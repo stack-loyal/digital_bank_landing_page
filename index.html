@@ -7,6 +7,8 @@
     <title>Digital bank</title>
     <link rel="icon" href="digitalbank-landing-page-master/images/logo-dark.svg">
     <link rel="stylesheet" href="style.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
 </head>
 
 <body>
@@ -30,7 +32,7 @@
 
     <section class="hero-section">
 
-        <div class="body">
+        <div class="body" data-aos="fade-right">
 
             <h2>Next Generation Digital Banking</h2>
             <p>Take your financial life online. Your Digitalbank account will be one-stop-shop for spending, saving,
@@ -40,7 +42,7 @@
 
         </div>
 
-        <img src="digitalbank-landing-page-master/images/image-mockups.png" alt="">
+        <img src="digitalbank-landing-page-master/images/image-mockups.png" alt="" data-aos="fade-left" data-aos-duration="3000">
 
     </section>
 
@@ -49,11 +51,10 @@
         <div class="normal">
             <h2>Why choose Digitalbank?</h2>
 
-            <p>We leverage Open Banking to turn your bank account into your fianacial hub. Control like never before.
-            </p>
+            <p>We leverage Open Banking to turn your bank account into your fianacial hub. Control like never before.</p>
         </div>
 
-        <main class="real">
+        <main class="real" data-aos="fade-up" data-aos-anchor-placement="bottom-bottom" data-aos-duration="3000">
 
             <div>
                 <img src="digitalbank-landing-page-master/images/icon-online.svg" alt="">
@@ -93,28 +94,28 @@
 
         <main class="tops">
 
-            <div class="form">
+            <div class="form" data-aos="fade-left" data-aos-anchor="#example-anchor" data-aos-offset="500" data-aos-duration="3000">
                 <img src="digitalbank-landing-page-master/images/image-currency.jpg" alt="">
                 <h6>By Claire Robinson</h6>
                 <h4><a href="">Receive money in any currency with no fees</a></h4>
                 <p>The world is getting smaller and we're becoming more mobile. So why should you be forced to only receive money in a single...</p>
             </div>
 
-            <div class="form">
+            <div class="form" data-aos="fade-left" data-aos-anchor="#example-anchor" data-aos-offset="500" data-aos-duration="3000">
                 <img src="digitalbank-landing-page-master/images/image-restaurant.jpg" alt="">
                 <h6>By Wilson Hutton</h6>
                 <h4><a href="">Treat yourself without worrying about money</a></h4>
                 <p>Our simple budgetting feature allows you to seperate out your spending and set realistic limits each months. That means you...</p>
             </div>
 
-            <div class="form">
+            <div class="form" data-aos="fade-left" data-aos-anchor="#example-anchor" data-aos-offset="500" data-aos-duration="3000">
                 <img src="digitalbank-landing-page-master/images/image-plane.jpg" alt="">
                 <h6>By Wilson Hutton</h6>
                 <h4><a href="">Take your Digitalbank card wherever you go</a></h4>
                 <p>We want you to enjoy your travels. This is why we dont charge any fees on purchases while you're abroad. We'll even...</p>
             </div>
 
-            <div class="form">
+            <div class="form" data-aos="fade-left" data-aos-anchor="#example-anchor" data-aos-offset="500" data-aos-duration="3000">
                 <img src="digitalbank-landing-page-master/images/image-confetti.jpg" alt="">
                 <h6>By Claire Robertson</h6>
                 <h4><a href="">Our invite-only Beta accounts are now live</a></h4>
@@ -181,6 +182,12 @@
         </main>
 
     </header>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <script>
+         AOS.init();
+    </script>
 
 </body>
 
