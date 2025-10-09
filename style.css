@@ -208,6 +208,12 @@ article .real {
     
 }
 
+.social-media ul li {
+    text-decoration: none;
+    list-style: none;
+    display: inline;
+}
+
 .okay {
 
     display: flex;
@@ -218,7 +224,7 @@ article .real {
     margin-left: 90px;
 }
 
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 850px) {
 
     .navbar {
         flex-direction: column;
@@ -251,11 +257,12 @@ article .real {
     .body h2 {
         width: 100%;
         font-size: 30px;
+        margin-top: 30px;
     }
 
     .body p {
         width: 100%;
-        font-size: 14px;
+        font-size: 15px;
     }
 
     .all {
@@ -292,6 +299,7 @@ article .real {
     .done {
         flex-direction: column;
         align-items: center;
+        text-align: center;
     }
 
     .done ul {
@@ -299,10 +307,13 @@ article .real {
         margin-bottom: 20px;
     }
 
-    .social-media {
+    .social-media ul li {
         margin-left: 0;
-       flex-direction: column;
         margin-bottom: 20px;
+    }
+
+    .social-media ul {
+        flex-direction: column;
     }
 
     .copyright {
