@@ -6,6 +6,10 @@
     box-sizing: border-box;
 }
 
+body {
+    overflow-x: hidden;
+}
+
 .navbar ul li {
     display: inline;
     list-style: none;
@@ -30,6 +34,7 @@
     background-color: white;
     padding: 10px;
     position: fixed;
+    z-index: 1;
     top: 0;
     width: 100%;
 }
@@ -293,8 +298,13 @@ article .real {
     }
 
     .tops {
-        flex-direction: column;
+        display:inline;
         align-items: center;
+        
+    }
+
+    .tops div {
+        margin-bottom: 30px;
     }
 
     .tops div h4, .tops div p {
@@ -323,5 +333,9 @@ article .real {
 
     .copyright {
         margin: 20px;
+    }
+
+    .okay div ul li {
+      display:inline;
     }
 }
