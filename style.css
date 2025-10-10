@@ -291,7 +291,7 @@ article .real {
     }
 
     .tops {
-        flex-direction: column;
+        display:inline;
         align-items: center;
     }
 
