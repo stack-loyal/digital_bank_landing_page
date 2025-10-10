@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&display=swap');
+u@import url('https://fonts.googleapis.com/css2?family=Oleo+Script:wght@400;700&display=swap');
 
 * {
     margin: 0;
@@ -321,5 +321,9 @@ article .real {
 
     .copyright {
         margin: 20px;
+    }
+
+    .okay {
+      display:flex;
     }
 }
